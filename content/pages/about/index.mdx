@@ -4,6 +4,8 @@ slug: "/about"
 cover: "./armondophotopi3.jpg"
 ---
 
+import { withPrefix } from "gatsby"
+
 import SocialLinks from "../../../src/components/SocialLinks"
 
 # About
@@ -38,14 +40,23 @@ Leslee Smucker is a violinist, composer-improviser, and interdisciplinary artist
   }}
 >
   <img
-    src="./CF-RGB-lichtpaars.png"
+    src={withPrefix("/images/CF-RGB-lichtpaars.png")}
     alt="CF Logo"
-    style={{ width: "45%", height: "auto" }}
+    style={{
+      width: "40%",
+      height: "auto",
+      objectFit: "contain"
+    }}
   />
   <img
-    src="./naflogo.png"
+    src={withPrefix("/images/naflogo.png")}
     alt="NAF Logo"
-    style={{ width: "45%", height: "auto" }}
+    style={{
+      width: "40%",
+      height: "auto",
+      objectFit: "contain"
+    }}
   />
 </div>
+
 
